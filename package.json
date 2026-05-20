@@ -1,5 +1,5 @@
 {
-  "name": "openclaw-notion-plugin",
+  "name": "@sirquy/openclaw-notion-plugin",
   "version": "0.1.0",
   "type": "module",
   "private": false,
