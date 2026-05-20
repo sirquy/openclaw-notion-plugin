@@ -1,6 +1,6 @@
 {
   "name": "@sirquy/openclaw-notion-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "private": false,
   "description": "OpenClaw agent tools for Notion API",
