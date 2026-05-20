@@ -2,7 +2,7 @@
   "id": "openclaw-notion-plugin",
   "name": "OpenClaw Notion Plugin",
   "description": "Adds Notion workspace tools: search, retrieve pages/databases, query databases, create/update pages, and append blocks.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "configSchema": {
     "type": "object",
     "additionalProperties": true,
