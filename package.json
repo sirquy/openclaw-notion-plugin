@@ -1,0 +1,72 @@
+{
+  "name": "openclaw-notion-plugin",
+  "version": "0.1.0",
+  "type": "module",
+  "private": false,
+  "description": "OpenClaw agent tools for Notion API",
+  "license": "MIT",
+  "author": "Quy Nguyen <clawnymous@gmail.com>",
+  "homepage": "https://github.com/sirquy/openclaw-notion-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/sirquy/openclaw-notion-plugin/issues"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "notion",
+    "notion-api"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sirquy/openclaw-notion-plugin.git"
+  },
+  "files": [
+    "dist",
+    "openclaw.plugin.json"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "openclaw": {
+    "extensions": [
+      "./dist/index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.3.24-beta.2",
+      "minGatewayVersion": ">=2026.3.24-beta.2"
+    }
+  },
+  "dependencies": {
+    "@notionhq/client": "latest",
+    "@sinclair/typebox": "^0.34.0"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --tsconfig tsconfig.json",
+    "dev": "tsup src/index.ts --format esm --dts --watch --tsconfig tsconfig.json",
+    "prepack": "npm run build",
+    "publish:dry-run": "npm publish --dry-run",
+    "release": "npm publish"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "openclaw": ">=2026.3.24-beta.2",
+    "tsup": "^8.5.1",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.3.24-beta.2"
+  },
+  "peerDependenciesMeta": {
+    "openclaw": {
+      "optional": true
+    }
+  }
+}
